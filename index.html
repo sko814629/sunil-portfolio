@@ -4,80 +4,272 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sunil Kumar — Website Designer & Frontend Developer | Hoshiarpur, Punjab</title>
-<meta name="description" content="Sunil Kumar, Website Designer and Frontend Developer from Hoshiarpur, Punjab. Website designing, frontend development, WordPress, Shopify, Figma to HTML. Live work: Exam Practice, Shaadi Card Maker, FormMitra.">
+<meta name="description" content="Sunil Kumar, Website Designer and Frontend Developer from Hoshiarpur, Punjab. Premium mobile-friendly websites, WordPress, Shopify and Figma to HTML. Live work: Exam Practice, Shaadi Card Maker, FormMitra.">
+<meta property="og:title" content="Sunil Kumar — Website Designer & Frontend Developer">
+<meta property="og:description" content="Premium, mobile-friendly websites for shops, coaching institutes, clinics and small businesses.">
+<meta property="og:type" content="website">
 <style>
+:root{
+  --bg:#07070d; --bg2:#0d0d18; --panel:rgba(255,255,255,.045);
+  --line:rgba(255,255,255,.10); --text:#f5f2ea; --muted:#b9b4a8;
+  --gold:#e8c476; --gold2:#b98a3e; --green:#25d366;
+  --radius:22px;
+}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1a1a2e;background:#f7f7fb;line-height:1.6}
-.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
-header{background:linear-gradient(135deg,#14142b,#2b2b5e);color:#fff;padding:64px 0 56px;text-align:center}
-header h1{font-size:clamp(2.2rem,6vw,3.6rem);letter-spacing:.5px}
-header .role{font-size:clamp(1.05rem,3vw,1.4rem);color:#ffd166;margin:8px 0 6px;font-weight:600}
-header p{color:#d6d6e8;max-width:640px;margin:0 auto}
-.btn{display:inline-block;background:#25d366;color:#fff;font-weight:700;padding:14px 30px;border-radius:50px;text-decoration:none;margin-top:24px;font-size:1.05rem}
-.btn:hover{background:#1eb856}
-section{padding:48px 0 8px}
-h2{font-size:1.7rem;margin-bottom:20px;color:#14142b}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.card{background:#fff;border-radius:14px;padding:24px;box-shadow:0 2px 12px rgba(20,20,43,.08)}
-.card h3{margin-bottom:8px;color:#2b2b5e}
-.card p{color:#444;font-size:.97rem}
-.card a{color:#1a73e8;font-weight:600;text-decoration:none}
-.price{font-size:1.5rem;font-weight:800;color:#14142b;margin:6px 0}
-.price small{font-size:.85rem;color:#777;font-weight:400}
-.tags{display:flex;flex-wrap:wrap;gap:10px}
-.tag{background:#2b2b5e;color:#fff;padding:8px 16px;border-radius:50px;font-size:.92rem}
-.exp li{margin:0 0 10px 20px;color:#333}
-footer{background:#14142b;color:#d6d6e8;text-align:center;padding:36px 20px;margin-top:56px}
-footer a{color:#25d366;font-weight:700;text-decoration:none}
-.note{color:#666;font-size:.92rem;margin-top:10px}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+::selection{background:var(--gold);color:#111}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.gold{background:linear-gradient(100deg,#f6e2ac,#e8c476 45%,#b98a3e);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ---------- Nav ---------- */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(7,7,13,.78);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:14px}
+.logo{font-weight:800;letter-spacing:.4px;font-size:1.08rem}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:26px;font-size:.95rem;color:var(--muted)}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{background:linear-gradient(100deg,#f0d48e,#c99b4a);color:#171106;font-weight:800;padding:10px 20px;border-radius:50px;font-size:.92rem;white-space:nowrap}
+@media(max-width:760px){.nav-links{display:none}}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;padding:96px 0 78px;text-align:center;background:
+  radial-gradient(700px 380px at 50% -60px,rgba(232,196,118,.20),transparent 65%),
+  radial-gradient(520px 320px at 88% 30%,rgba(90,70,180,.16),transparent 65%),
+  radial-gradient(520px 320px at 10% 55%,rgba(37,211,102,.07),transparent 65%),
+  linear-gradient(180deg,#0a0a14,var(--bg))}
+.badge{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(232,196,118,.45);color:var(--gold);padding:8px 18px;border-radius:50px;font-size:.86rem;font-weight:700;letter-spacing:.6px;text-transform:uppercase;background:rgba(232,196,118,.06)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(37,211,102,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.hero h1{font-size:clamp(2.7rem,7.5vw,5.1rem);line-height:1.08;letter-spacing:-.5px;margin:26px auto 10px;max-width:900px}
+.hero .role{font-size:clamp(1.05rem,3vw,1.45rem);font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold)}
+.hero p.lead{color:var(--muted);max-width:680px;margin:20px auto 0;font-size:clamp(1rem,2.4vw,1.14rem)}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.btn-wa{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(100deg,#2ee06f,#1eb856);color:#06280f;font-weight:800;padding:16px 34px;border-radius:50px;font-size:1.05rem;box-shadow:0 12px 34px rgba(37,211,102,.28);transition:transform .2s}
+.btn-wa:hover{transform:translateY(-3px)}
+.btn-ghost{display:inline-block;border:1px solid var(--line);color:var(--text);font-weight:700;padding:16px 32px;border-radius:50px;background:var(--panel);transition:border-color .2s,transform .2s}
+.btn-ghost:hover{border-color:var(--gold);transform:translateY(-3px)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:760px;margin:56px auto 0}
+.stat{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:22px 12px}
+.stat b{display:block;font-size:clamp(1.5rem,4vw,2.1rem);color:var(--gold)}
+.stat span{color:var(--muted);font-size:.9rem}
+@media(max-width:560px){.stats{grid-template-columns:1fr 1fr 1fr;gap:10px}.stat{padding:16px 6px}.stat span{font-size:.78rem}}
+
+/* ---------- Marquee ---------- */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;overflow:hidden;background:var(--bg2)}
+.marquee-track{display:flex;gap:44px;width:max-content;animation:scroll 26s linear infinite;color:var(--muted);font-weight:700;letter-spacing:1.6px;text-transform:uppercase;font-size:.88rem;white-space:nowrap}
+.marquee-track b{color:var(--gold)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---------- Sections ---------- */
+section{padding:84px 0 10px}
+.kicker{color:var(--gold);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:.82rem;text-align:center}
+h2{font-size:clamp(1.9rem,4.6vw,2.7rem);text-align:center;margin:10px auto 14px;letter-spacing:-.4px}
+.sub{color:var(--muted);text-align:center;max-width:640px;margin:0 auto 44px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.show{opacity:1;transform:none}
+
+/* ---------- Work cards ---------- */
+.work{border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border-radius:var(--radius);overflow:hidden;transition:transform .25s,border-color .25s}
+.work:hover{transform:translateY(-6px);border-color:rgba(232,196,118,.55)}
+.browser{padding:14px 16px 0}
+.browser-bar{display:flex;align-items:center;gap:7px;background:rgba(0,0,0,.4);border:1px solid var(--line);border-bottom:none;border-radius:14px 14px 0 0;padding:10px 14px}
+.browser-bar i{width:10px;height:10px;border-radius:50%}
+.browser-bar i:nth-child(1){background:#ff5f57}.browser-bar i:nth-child(2){background:#febc2e}.browser-bar i:nth-child(3){background:#28c840}
+.browser-bar span{margin-left:8px;color:var(--muted);font-size:.78rem;background:rgba(255,255,255,.06);padding:3px 12px;border-radius:50px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.preview{height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:18px;border:1px solid var(--line)}
+.preview .big{font-size:1.55rem;font-weight:800;letter-spacing:.3px}
+.preview .small{font-size:.88rem;opacity:.88;max-width:280px}
+.preview .pill{margin-top:6px;font-size:.78rem;font-weight:800;padding:7px 16px;border-radius:50px;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.35)}
+.p-exam{background:linear-gradient(135deg,#123a8f,#1a73e8 60%,#37b6ff);color:#fff}
+.p-shaadi{background:linear-gradient(135deg,#4a0e18,#8e1f2f 55%,#c99b4a);color:#fff7e6}
+.p-form{background:linear-gradient(135deg,#0b4f3a,#0e9f6e 60%,#34d399);color:#eafff5}
+.work-body{padding:24px}
+.work-body h3{font-size:1.28rem;margin-bottom:8px}
+.work-body p{color:var(--muted);font-size:.96rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.chip{font-size:.78rem;font-weight:700;color:var(--gold);border:1px solid rgba(232,196,118,.4);padding:5px 12px;border-radius:50px;background:rgba(232,196,118,.06)}
+.visit{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--gold)}
+.visit:hover{gap:13px}
+.visit{transition:gap .2s}
+
+/* ---------- Services ---------- */
+.svc{border:1px solid var(--line);background:var(--panel);border-radius:var(--radius);padding:30px 26px;transition:transform .25s,border-color .25s}
+.svc:hover{transform:translateY(-5px);border-color:rgba(232,196,118,.55)}
+.svc .num{font-size:.85rem;font-weight:800;letter-spacing:2px;color:var(--gold)}
+.svc .icon{font-size:2rem;margin:14px 0 10px}
+.svc h3{font-size:1.22rem;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:.96rem}
+
+/* ---------- Skills / Experience ---------- */
+.tags{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:820px;margin:0 auto}
+.tag{border:1px solid var(--line);background:var(--panel);padding:11px 22px;border-radius:50px;font-weight:700;font-size:.95rem;transition:border-color .2s,color .2s}
+.tag:hover{border-color:var(--gold);color:var(--gold)}
+.timeline{max-width:760px;margin:0 auto;border-left:2px solid rgba(232,196,118,.35);padding-left:30px}
+.tl{position:relative;padding-bottom:30px}
+.tl:last-child{padding-bottom:6px}
+.tl::before{content:"";position:absolute;left:-39px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(232,196,118,.15)}
+.tl h3{font-size:1.14rem}
+.tl span{color:var(--gold);font-weight:700;font-size:.92rem}
+.tl p{color:var(--muted);font-size:.95rem}
+
+/* ---------- Process ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.step{text-align:center;border:1px solid var(--line);background:var(--panel);border-radius:var(--radius);padding:30px 22px}
+.step .n{width:52px;height:52px;margin:0 auto 16px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.2rem;color:#171106;background:linear-gradient(135deg,#f0d48e,#c99b4a)}
+.step h3{margin-bottom:8px}
+.step p{color:var(--muted);font-size:.94rem}
+
+/* ---------- Pricing ---------- */
+.price-card{position:relative;border:1px solid var(--line);background:var(--panel);border-radius:var(--radius);padding:36px 28px;text-align:center;transition:transform .25s}
+.price-card:hover{transform:translateY(-6px)}
+.price-card.hot{border:1px solid rgba(232,196,118,.7);background:linear-gradient(180deg,rgba(232,196,118,.13),rgba(255,255,255,.03));box-shadow:0 24px 60px rgba(185,138,62,.16)}
+.hot-tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:linear-gradient(100deg,#f0d48e,#c99b4a);color:#171106;font-weight:800;font-size:.8rem;letter-spacing:1px;padding:7px 20px;border-radius:50px;text-transform:uppercase;white-space:nowrap}
+.price-card h3{font-size:1.15rem;letter-spacing:.4px}
+.amount{font-size:2.7rem;font-weight:800;margin:14px 0 2px}
+.amount small{font-size:.95rem;color:var(--muted);font-weight:600}
+.price-card ul{list-style:none;margin:22px 0 28px;text-align:left;color:var(--muted);font-size:.96rem}
+.price-card li{padding:7px 0 7px 28px;position:relative;border-bottom:1px dashed rgba(255,255,255,.07)}
+.price-card li::before{content:"✓";position:absolute;left:2px;color:var(--gold);font-weight:800}
+.price-btn{display:block;font-weight:800;padding:15px;border-radius:50px;border:1px solid rgba(232,196,118,.6);color:var(--gold);transition:background .2s,color .2s}
+.price-btn:hover{background:var(--gold);color:#171106}
+.hot .price-btn{background:linear-gradient(100deg,#2ee06f,#1eb856);border:none;color:#06280f}
+.note{color:var(--muted);text-align:center;margin-top:30px;font-size:.96rem}
+.note b{color:var(--gold)}
+
+/* ---------- CTA / Footer ---------- */
+.cta{margin:90px 0 0;border:1px solid rgba(232,196,118,.45);border-radius:30px;padding:60px 30px;text-align:center;background:
+  radial-gradient(560px 260px at 50% -40px,rgba(232,196,118,.22),transparent 65%),linear-gradient(180deg,#12101e,#0a0a14)}
+.cta h2{margin-top:0}
+.cta p{color:var(--muted);max-width:560px;margin:0 auto}
+footer{margin-top:80px;border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 34px;text-align:center;color:var(--muted)}
+footer .logo{color:var(--text);margin-bottom:8px}
+footer a{color:var(--green);font-weight:800}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,#2ee06f,#1eb856);display:flex;align-items:center;justify-content:center;font-size:1.7rem;box-shadow:0 14px 34px rgba(0,0,0,.45);transition:transform .2s}
+.float-wa:hover{transform:scale(1.08)}
+@media(max-width:560px){section{padding:62px 0 6px}.hero{padding:70px 0 60px}.cta{padding:44px 22px}}
 </style>
 </head>
 <body>
-<header>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="logo" href="#">Sunil<span>.</span>Kumar</a>
+    <div class="nav-links">
+      <a href="#work">Live Work</a>
+      <a href="#services">Services</a>
+      <a href="#prices">Prices</a>
+      <a href="#experience">Experience</a>
+    </div>
+    <a class="nav-cta" href="https://wa.me/917814541086?text=Namaste%20Sunil%2C%20mujhe%20website%20banwani%20hai" target="_blank" rel="noopener">Hire Me</a>
+  </div>
+</nav>
+
+<header class="hero">
   <div class="wrap">
-    <h1>Sunil Kumar</h1>
-    <div class="role">Website Designer &amp; Frontend Developer</div>
-    <p>Hoshiarpur, Punjab, India &middot; 2+ years experience &middot; I design and build fast, mobile-friendly websites for shops, coaching institutes, clinics and small businesses.</p>
-    <a class="btn" href="https://wa.me/917814541086?text=Namaste%20Sunil%2C%20mujhe%20website%20banwani%20hai">WhatsApp Par Baat Karo — Hire Me</a>
+    <span class="badge"><i></i> Available for New Projects</span>
+    <h1>Websites That Make Your Business Look <span class="gold">Premium</span></h1>
+    <div class="role">Sunil Kumar &middot; Website Designer &amp; Frontend Developer</div>
+    <p class="lead">Hoshiarpur, Punjab, India &middot; 2+ years experience. I design and build fast, mobile-friendly websites for shops, coaching institutes, clinics and small businesses — design itna saaf ki customer pehli nazar me trust kare.</p>
+    <div class="hero-btns">
+      <a class="btn-wa" href="https://wa.me/917814541086?text=Namaste%20Sunil%2C%20mujhe%20website%20banwani%20hai" target="_blank" rel="noopener">💬 WhatsApp Par Baat Karo — Hire Me</a>
+      <a class="btn-ghost" href="#work">Mera Live Kaam Dekho ↓</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>2+</b><span>Years Experience</span></div>
+      <div class="stat"><b>3</b><span>Live Websites</span></div>
+      <div class="stat"><b>100%</b><span>Mobile Friendly</span></div>
+    </div>
   </div>
 </header>
 
-<section class="wrap">
-  <h2>My Live Work (Real Websites)</h2>
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>Website Designing <b>✦</b></span><span>Frontend Development <b>✦</b></span><span>WordPress <b>✦</b></span><span>Shopify Store <b>✦</b></span><span>Figma to HTML <b>✦</b></span><span>Mobile Friendly <b>✦</b></span>
+  </div>
+</div>
+
+<section class="wrap" id="work">
+  <div class="kicker">Portfolio</div>
+  <h2>My Live Work — <span class="gold">Real Websites</span></h2>
+  <p class="sub">Ye teeno websites abhi live hain. Khud khol kar dekho — yahi design quality aapke business ko milegi.</p>
   <div class="grid">
-    <div class="card">
-      <h3>Exam Practice</h3>
-      <p>Free RRB NTPC mock test website for students — practice sets, solutions and daily questions, with Supabase database behind it.</p>
-      <p><a href="https://exampractice.sk0814629.workers.dev/" target="_blank" rel="noopener">Visit Website &rarr;</a></p>
-    </div>
-    <div class="card">
-      <h3>Shaadi Card Maker</h3>
-      <p>Free digital wedding card maker — 24 free designs, photo upload, HD download, WhatsApp sharing and UPI payment setup for premium cards.</p>
-      <p><a href="https://shaadi-card-maker.sk0814629.workers.dev/" target="_blank" rel="noopener">Visit Website &rarr;</a></p>
-    </div>
-    <div class="card">
-      <h3>FormMitra</h3>
-      <p>Free online tools for form filling — photo resize, signature and PDF tools, no login needed.</p>
-      <p><a href="https://formmila.sk0814629.workers.dev/" target="_blank" rel="noopener">Visit Website &rarr;</a></p>
-    </div>
+
+    <article class="work reveal">
+      <div class="browser">
+        <div class="browser-bar"><i></i><i></i><i></i><span>exampractice.sk0814629.workers.dev</span></div>
+        <div class="preview p-exam">
+          <div class="big">🎓 Exam Practice</div>
+          <div class="small">Free RRB NTPC Mock Test — Practice Sets &amp; Solutions</div>
+          <span class="pill">FREE TEST SHURU KARO</span>
+        </div>
+      </div>
+      <div class="work-body">
+        <h3>Exam Practice</h3>
+        <p>Free RRB NTPC mock test website for students — practice sets, solutions and daily questions, with Supabase database behind it.</p>
+        <div class="chips"><span class="chip">React</span><span class="chip">Supabase</span><span class="chip">SEO</span></div>
+        <a class="visit" href="https://exampractice.sk0814629.workers.dev/" target="_blank" rel="noopener">Visit Website <span>&rarr;</span></a>
+      </div>
+    </article>
+
+    <article class="work reveal">
+      <div class="browser">
+        <div class="browser-bar"><i></i><i></i><i></i><span>shaadi-card-maker.sk0814629.workers.dev</span></div>
+        <div class="preview p-shaadi">
+          <div class="big">💌 Shaadi Card Maker</div>
+          <div class="small">Luxury Digital Invitation — 24 Free Designs</div>
+          <span class="pill">FREE CARD BANAYE</span>
+        </div>
+      </div>
+      <div class="work-body">
+        <h3>Shaadi Card Maker</h3>
+        <p>Free digital wedding card maker — 24 free designs, photo upload, HD download, WhatsApp sharing and UPI payment setup for premium cards.</p>
+        <div class="chips"><span class="chip">HTML / CSS / JS</span><span class="chip">UPI Payment</span><span class="chip">WhatsApp Share</span></div>
+        <a class="visit" href="https://shaadi-card-maker.sk0814629.workers.dev/" target="_blank" rel="noopener">Visit Website <span>&rarr;</span></a>
+      </div>
+    </article>
+
+    <article class="work reveal">
+      <div class="browser">
+        <div class="browser-bar"><i></i><i></i><i></i><span>formmila.sk0814629.workers.dev</span></div>
+        <div class="preview p-form">
+          <div class="big">🛠️ FormMitra</div>
+          <div class="small">Photo, Signature &amp; PDF Tools — No Login</div>
+          <span class="pill">FREE TOOLS</span>
+        </div>
+      </div>
+      <div class="work-body">
+        <h3>FormMitra</h3>
+        <p>Free online tools for form filling — photo resize, signature and PDF tools, no login needed.</p>
+        <div class="chips"><span class="chip">Web Tools</span><span class="chip">PDF Tools</span><span class="chip">No Login</span></div>
+        <a class="visit" href="https://formmila.sk0814629.workers.dev/" target="_blank" rel="noopener">Visit Website <span>&rarr;</span></a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="wrap" id="services">
+  <div class="kicker">What I Do</div>
+  <h2>Premium <span class="gold">Services</span></h2>
+  <p class="sub">Design se lekar live website tak — sab kuch ek hi jagah, saaf kaam aur sahi daam.</p>
+  <div class="grid">
+    <div class="svc reveal"><div class="num">01</div><div class="icon">🎨</div><h3>Website Designing</h3><p>Beautiful, mobile-friendly design for your business — colours, layout and photos that make customers trust you.</p></div>
+    <div class="svc reveal"><div class="num">02</div><div class="icon">💻</div><h3>Frontend Development</h3><p>HTML, CSS, JavaScript, Bootstrap and Tailwind — fast pages that open well on every phone and computer.</p></div>
+    <div class="svc reveal"><div class="num">03</div><div class="icon">📝</div><h3>WordPress / Elementor</h3><p>Business website on WordPress that you can update yourself — pages, photos, offers and contact form.</p></div>
+    <div class="svc reveal"><div class="num">04</div><div class="icon">🛍️</div><h3>Shopify Store</h3><p>Online shop setup and customisation — products, prices, payment and WhatsApp order button.</p></div>
+    <div class="svc reveal"><div class="num">05</div><div class="icon">🖼️</div><h3>Figma to HTML</h3><p>Your Figma design converted into clean, working web pages, pixel by pixel.</p></div>
+    <div class="svc reveal"><div class="num">06</div><div class="icon">⚙️</div><h3>Backend Support</h3><p>Contact and enquiry forms, Supabase database setup, and UPI payment setup — the same working features you can see on my live websites above.</p></div>
   </div>
 </section>
 
 <section class="wrap">
-  <h2>Services</h2>
-  <div class="grid">
-    <div class="card"><h3>Website Designing</h3><p>Beautiful, mobile-friendly design for your business — colours, layout and photos that make customers trust you.</p></div>
-    <div class="card"><h3>Frontend Development</h3><p>HTML, CSS, JavaScript, Bootstrap and Tailwind — fast pages that open well on every phone and computer.</p></div>
-    <div class="card"><h3>WordPress / Elementor</h3><p>Business website on WordPress that you can update yourself — pages, photos, offers and contact form.</p></div>
-    <div class="card"><h3>Shopify Store</h3><p>Online shop setup and customisation — products, prices, payment and WhatsApp order button.</p></div>
-    <div class="card"><h3>Figma to HTML</h3><p>Your Figma design converted into clean, working web pages, pixel by pixel.</p></div>
-    <div class="card"><h3>Backend Support</h3><p>Contact and enquiry forms, Supabase database setup, and UPI payment setup — the same working features you can see on my live websites above.</p></div>
-  </div>
-</section>
-
-<section class="wrap">
-  <h2>Skills</h2>
-  <div class="tags">
+  <div class="kicker">Expertise</div>
+  <h2>My <span class="gold">Skills</span></h2>
+  <p class="sub">Sirf wahi skills jo sach me aati hain — koi jhootha claim nahi.</p>
+  <div class="tags reveal">
     <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
     <span class="tag">Bootstrap 5</span><span class="tag">Tailwind CSS</span><span class="tag">WordPress</span>
     <span class="tag">Elementor</span><span class="tag">Shopify</span><span class="tag">Figma to HTML</span>
@@ -85,28 +277,106 @@ footer a{color:#25d366;font-weight:700;text-decoration:none}
   </div>
 </section>
 
-<section class="wrap">
-  <h2>Experience</h2>
-  <ul class="exp">
-    <li><strong>Shine Dezign Infonet Pvt. Ltd.</strong> — Website Designer</li>
-    <li><strong>WebNaitra</strong> — Website Designer</li>
-    <li><strong>Persistent Systems</strong> — Frontend work</li>
-  </ul>
+<section class="wrap" id="experience">
+  <div class="kicker">Career</div>
+  <h2>Work <span class="gold">Experience</span></h2>
+  <p class="sub">2+ saal ka real company experience website designing aur frontend me.</p>
+  <div class="timeline reveal">
+    <div class="tl"><h3>Shine Dezign Infonet Pvt. Ltd.</h3><span>Website Designer</span><p>Business websites ki designing aur frontend development.</p></div>
+    <div class="tl"><h3>WebNaitra</h3><span>Website Designer</span><p>Client websites ke design aur page layouts.</p></div>
+    <div class="tl"><h3>Persistent Systems</h3><span>Frontend Work</span><p>Frontend pages aur UI ka kaam.</p></div>
+  </div>
 </section>
 
 <section class="wrap">
-  <h2>Website Prices</h2>
-  <div class="grid">
-    <div class="card"><h3>One-Page Website</h3><div class="price">&#8377;4,999 <small>se shuru &middot; from $99</small></div><p>For salon, gym, coaching, clinic or shop — services, photos, address, map, call and WhatsApp button.</p></div>
-    <div class="card"><h3>Business Website</h3><div class="price">&#8377;9,999 <small>se shuru</small></div><p>Home, About, Services, Gallery and Contact pages with enquiry form.</p></div>
-    <div class="card"><h3>Shopify Shop</h3><div class="price">&#8377;14,999 <small>se shuru</small></div><p>Online store with products, payment setup and WhatsApp ordering.</p></div>
+  <div class="kicker">Simple Process</div>
+  <h2>Kaam Kaise <span class="gold">Hoga?</span></h2>
+  <p class="sub">Koi confusion nahi — 4 simple steps me aapki website live.</p>
+  <div class="steps">
+    <div class="step reveal"><div class="n">1</div><h3>WhatsApp Par Baat</h3><p>Apne business ke baare me batao — kya chahiye, kaisa design pasand hai.</p></div>
+    <div class="step reveal"><div class="n">2</div><h3>Sample Design</h3><p>Pehle sample design dekh lo. Pasand aaye tabhi kaam shuru hoga.</p></div>
+    <div class="step reveal"><div class="n">3</div><h3>Website Ready</h3><p>50% advance par kaam shuru, website ready hone par baaki 50%.</p></div>
+    <div class="step reveal"><div class="n">4</div><h3>Live + Support</h3><p>Website live karke link dunga, chalana bhi samjha dunga.</p></div>
   </div>
-  <p class="note">Pehle sample design dekh lo, pasand aaye tab kaam shuru. 50% advance, 50% website ready hone par.</p>
 </section>
+
+<section class="wrap" id="prices">
+  <div class="kicker">Pricing</div>
+  <h2>Website <span class="gold">Prices</span></h2>
+  <p class="sub">Saaf daam, koi hidden charge nahi. Pehle sample design, phir kaam.</p>
+  <div class="grid">
+    <div class="price-card reveal">
+      <h3>One-Page Website</h3>
+      <div class="amount">&#8377;4,999 <small>se shuru &middot; from $99</small></div>
+      <ul>
+        <li>Salon, gym, coaching, clinic ya shop ke liye</li>
+        <li>Services aur photos</li>
+        <li>Address aur Google Map</li>
+        <li>Call aur WhatsApp button</li>
+        <li>Mobile-friendly premium design</li>
+      </ul>
+      <a class="price-btn" href="https://wa.me/917814541086?text=Namaste%20Sunil%2C%20mujhe%20One-Page%20Website%20banwani%20hai" target="_blank" rel="noopener">WhatsApp Par Order Karo</a>
+    </div>
+    <div class="price-card hot reveal">
+      <span class="hot-tag">★ Most Popular</span>
+      <h3>Business Website</h3>
+      <div class="amount">&#8377;9,999 <small>se shuru</small></div>
+      <ul>
+        <li>Home, About, Services pages</li>
+        <li>Gallery aur Contact page</li>
+        <li>Enquiry form</li>
+        <li>WhatsApp chat button</li>
+        <li>Mobile-friendly premium design</li>
+      </ul>
+      <a class="price-btn" href="https://wa.me/917814541086?text=Namaste%20Sunil%2C%20mujhe%20Business%20Website%20banwani%20hai" target="_blank" rel="noopener">WhatsApp Par Order Karo</a>
+    </div>
+    <div class="price-card reveal">
+      <h3>Shopify Shop</h3>
+      <div class="amount">&#8377;14,999 <small>se shuru</small></div>
+      <ul>
+        <li>Online store setup</li>
+        <li>Products aur prices</li>
+        <li>Payment setup</li>
+        <li>WhatsApp ordering</li>
+        <li>Mobile-friendly premium design</li>
+      </ul>
+      <a class="price-btn" href="https://wa.me/917814541086?text=Namaste%20Sunil%2C%20mujhe%20Shopify%20Shop%20banwani%20hai" target="_blank" rel="noopener">WhatsApp Par Order Karo</a>
+    </div>
+  </div>
+  <p class="note">Pehle <b>sample design</b> dekh lo, pasand aaye tab kaam shuru. <b>50% advance</b>, 50% website ready hone par.</p>
+</section>
+
+<div class="wrap">
+  <div class="cta reveal">
+    <h2>Apne Business Ko <span class="gold">Premium Look</span> Do</h2>
+    <p>Aaj hi WhatsApp par message karo. Sample design pehle dikhaunga — pasand aaye tabhi aage badhenge.</p>
+    <div class="hero-btns">
+      <a class="btn-wa" href="https://wa.me/917814541086?text=Namaste%20Sunil%2C%20mujhe%20website%20banwani%20hai" target="_blank" rel="noopener">💬 WhatsApp Par Baat Karo — Hire Me</a>
+    </div>
+  </div>
+</div>
 
 <footer>
-  <p><strong>Sunil Kumar</strong> &middot; Website Designer &amp; Frontend Developer &middot; Hoshiarpur, Punjab</p>
-  <p style="margin-top:10px"><a href="https://wa.me/917814541086?text=Namaste%20Sunil%2C%20mujhe%20website%20banwani%20hai">WhatsApp: 78145 41086</a></p>
+  <div class="wrap">
+    <div class="logo">Sunil<span style="color:var(--gold)">.</span>Kumar</div>
+    <p>Website Designer &amp; Frontend Developer &middot; Hoshiarpur, Punjab, India</p>
+    <p style="margin-top:12px"><a href="https://wa.me/917814541086?text=Namaste%20Sunil%2C%20mujhe%20website%20banwani%20hai" target="_blank" rel="noopener">WhatsApp: 78145 41086</a></p>
+    <p style="margin-top:14px;font-size:.88rem">© <span id="year"></span> Sunil Kumar. All rights reserved.</p>
+  </div>
 </footer>
+
+<a class="float-wa" href="https://wa.me/917814541086?text=Namaste%20Sunil%2C%20mujhe%20website%20banwani%20hai" target="_blank" rel="noopener" aria-label="WhatsApp par baat karo">💬</a>
+
+<script>
+// Marquee ko seamless loop ke liye duplicate karo
+var track = document.getElementById('marqueeTrack');
+track.innerHTML += track.innerHTML;
+// Scroll par cards dheere se show hon
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
